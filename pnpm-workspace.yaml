@@ -1,2 +1,4 @@
 packages:
   - 'apps/*'
+  - '!apps/web_backup'
+  - '!apps/*_backup'

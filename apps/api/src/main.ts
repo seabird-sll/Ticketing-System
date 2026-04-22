@@ -22,7 +22,10 @@ async function bootstrap() {
   const config = appConfig();
 
   app.setGlobalPrefix(config.apiPrefix);
-  app.enableVersioning({ type: VersioningType.URI, defaultVersion: config.apiVersion.replace('v', '') });
+  app.enableVersioning({
+    type: VersioningType.URI,
+    defaultVersion: config.apiVersion.replace('v', ''),
+  });
 
   await app.register(helmet as never, { contentSecurityPolicy: false });
   app.enableCors({

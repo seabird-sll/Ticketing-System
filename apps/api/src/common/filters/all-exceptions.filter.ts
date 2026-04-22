@@ -1,10 +1,4 @@
-import {
-  ArgumentsHost,
-  Catch,
-  ExceptionFilter,
-  HttpException,
-  HttpStatus,
-} from '@nestjs/common';
+import { ArgumentsHost, Catch, ExceptionFilter, HttpException, HttpStatus } from '@nestjs/common';
 import { Logger } from 'nestjs-pino';
 import { FastifyReply, FastifyRequest } from 'fastify';
 import { randomUUID } from 'crypto';
@@ -68,6 +62,9 @@ export class AllExceptionsFilter implements ExceptionFilter {
       this.logger.warn({ requestId, path: req.url, status, message }, 'request error');
     }
 
-    void res.status(status).header('x-request-id', requestId).send({ success: false, error: payload });
+    void res
+      .status(status)
+      .header('x-request-id', requestId)
+      .send({ success: false, error: payload });
   }
 }
