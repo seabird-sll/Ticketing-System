@@ -1,0 +1,152 @@
+# ──────────────────────────────────────────────
+# Dependencies
+# ──────────────────────────────────────────────
+node_modules/
+jspm_packages/
+bower_components/
+.pnp
+.pnp.js
+.pnp.cjs
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.log
+.yarn/install-state.gz
+.pnpm-store/
+
+# ──────────────────────────────────────────────
+# Build output
+# ──────────────────────────────────────────────
+dist/
+build/
+out/
+.next/
+.turbo/
+.nx/
+.parcel-cache/
+.cache/
+.swc/
+.rollup.cache/
+storybook-static/
+.docusaurus/
+.serverless/
+.vercel
+
+# ──────────────────────────────────────────────
+# Logs
+# ──────────────────────────────────────────────
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ──────────────────────────────────────────────
+# Testing / coverage
+# ──────────────────────────────────────────────
+coverage/
+.nyc_output/
+*.lcov
+junit.xml
+test-results/
+playwright-report/
+playwright/.cache/
+
+# ──────────────────────────────────────────────
+# Environment & secrets
+# ──────────────────────────────────────────────
+.env
+.env.local
+.env.*.local
+.env.development
+.env.development.local
+.env.test
+.env.test.local
+.env.production
+.env.production.local
+*.pem
+*.key
+*.crt
+secrets.json
+service-account*.json
+
+# ──────────────────────────────────────────────
+# Prisma
+# ──────────────────────────────────────────────
+apps/api/prisma/migrations/dev.db*
+*.sqlite
+*.sqlite3
+*.db-journal
+
+# ──────────────────────────────────────────────
+# Firebase / GCP / AWS credentials
+# ──────────────────────────────────────────────
+apps/api/firebase-service-account.json
+.firebase/
+.firebaserc.local
+gcloud-service-key.json
+.aws/
+
+# ──────────────────────────────────────────────
+# Docker
+# ──────────────────────────────────────────────
+*.pid
+*.pid.lock
+docker-compose.override.yml
+
+# ──────────────────────────────────────────────
+# TypeScript
+# ──────────────────────────────────────────────
+*.tsbuildinfo
+next-env.d.ts.bak
+
+# ──────────────────────────────────────────────
+# Editors & IDEs
+# ──────────────────────────────────────────────
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+*.swp
+*.swo
+*~
+*.sublime-workspace
+*.sublime-project
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+.history/
+.ionide/
+
+# ──────────────────────────────────────────────
+# OS
+# ──────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ──────────────────────────────────────────────
+# Misc caches
+# ──────────────────────────────────────────────
+.eslintcache
+.stylelintcache
+.npm
+.node_repl_history
+
+# ──────────────────────────────────────────────
+# Local backups & scratch
+# ──────────────────────────────────────────────
+apps/web_backup/
+*_backup/
+*.bak
+*.tmp
+*.orig

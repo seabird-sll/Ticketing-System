@@ -1,0 +1,36 @@
+{
+  "name": "sll-ticketing",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Sll_ticketing monorepo — NestJS API + Next.js web portal",
+  "scripts": {
+    "dev:api": "pnpm --filter sll-ticketing-api start:dev",
+    "dev:web": "pnpm --filter sll-ticketing-web dev",
+    "dev": "concurrently -n api,web -c blue,green \"pnpm dev:api\" \"pnpm dev:web\"",
+    "build:api": "pnpm --filter sll-ticketing-api build",
+    "build:web": "pnpm --filter sll-ticketing-web build",
+    "build": "pnpm -r run build",
+    "start:api": "pnpm --filter sll-ticketing-api start:prod",
+    "start:web": "pnpm --filter sll-ticketing-web start",
+    "lint": "pnpm -r --if-present run lint",
+    "test": "pnpm -r --if-present run test",
+    "typecheck": "pnpm -r --if-present run typecheck",
+    "format": "prettier --write \"apps/**/*.{ts,tsx,js,json,md}\"",
+    "prisma:generate": "pnpm --filter sll-ticketing-api prisma:generate",
+    "prisma:migrate:dev": "pnpm --filter sll-ticketing-api prisma:migrate:dev",
+    "prisma:migrate:deploy": "pnpm --filter sll-ticketing-api prisma:migrate:deploy",
+    "prisma:studio": "pnpm --filter sll-ticketing-api prisma:studio",
+    "db:seed": "pnpm --filter sll-ticketing-api db:seed",
+    "docker:up": "docker compose -f apps/api/docker-compose.yml up -d",
+    "docker:down": "docker compose -f apps/api/docker-compose.yml down"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "prettier": "^3.3.3"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "pnpm": ">=9.0.0"
+  },
+  "packageManager": "pnpm@9.12.0"
+}
